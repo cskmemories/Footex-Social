@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Footex Social | Football Scores & Updates</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">⚽ FOOTEX SOCIAL</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Live Scores</a>
+        <a href="#">Fixtures</a>
+        <a href="#">Results</a>
+        <a href="#">News</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="overlay">
+        <h1>Football Scores & Updates</h1>
+        <p>Your Ultimate Football News and Match Center</p>
+        <button>Explore Now</button>
+    </div>
+</section>
+
+<section class="live-section">
+    <h2>🔥 Live Matches</h2>
+
+    <div class="match-card">
+        <div>Manchester City</div>
+        <div class="score">2 - 1</div>
+        <div>Liverpool</div>
+    </div>
+
+    <div class="match-card">
+        <div>Real Madrid</div>
+        <div class="score">1 - 1</div>
+        <div>Barcelona</div>
+    </div>
+
+</section>
+
+<section class="news-section">
+    <h2>Latest Football News</h2>
+
+    <div class="news-grid">
+
+        <div class="news-card">
+            <h3>Champions League Updates</h3>
+            <p>Latest match reports and analysis.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Transfer Rumours</h3>
+            <p>Big clubs preparing for summer signings.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>League Highlights</h3>
+            <p>Weekly top goals and assists.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Footex Social. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
